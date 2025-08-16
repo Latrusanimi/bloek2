@@ -1,0 +1,3 @@
+C:/Users/steph/OneDrive - Berufsbildungszentrum Schaffhausen/Software_Entwicklung/Sem_5/test/bloek2/cmake-build-debug/CMakeFiles/bloek2.dir
+C:/Users/steph/OneDrive - Berufsbildungszentrum Schaffhausen/Software_Entwicklung/Sem_5/test/bloek2/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/steph/OneDrive - Berufsbildungszentrum Schaffhausen/Software_Entwicklung/Sem_5/test/bloek2/cmake-build-debug/CMakeFiles/rebuild_cache.dir
